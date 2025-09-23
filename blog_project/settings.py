@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     "allauth.account",
     "allauth.socialaccount",
     "dj_rest_auth.registration",
+    "drf_spectacular",
     # local
     'accounts.apps.AccountsConfig',
     'posts.apps.PostsConfig',
@@ -101,6 +102,13 @@ REST_FRAMEWORK = {
         "rest_framework.authentication.SessionAuthentication",
         "rest_framework.authentication.TokenAuthentication",
     ],
+    "DEFAULT_SCHEMA_CLASS": "drf_spectacular.openapi.AutoSchema",
+}
+
+SPECTACULAR_SETTINGS = {
+    "TITLE": "Blog Api project",
+    "DESCRIPTION": "A sample blog to learn about drf",
+    "VERSION": "1.0.0",
 }
 
 
